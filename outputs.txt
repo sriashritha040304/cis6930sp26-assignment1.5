@@ -1,27 +1,24 @@
 GatorLink: s.appalchity
 Node: c0706a-s8
-Loading dataset...
-Loading emotion dataset from Hugging Face...
-Dataset loaded successfully! Total samples: 16000
 
 === get_sample(n=3) ===
 {
   "count": 3,
   "samples": [
     {
-      "text": "im still feeling shaky i realized that i felt intolerably hot all the time which i may mention is the polar opposite of what i normally feel like",
-      "emotion": "fear",
-      "label": 4
-    },
-    {
-      "text": "i really like the job so far and i feel like i am genuinely putting some good out into the world",
+      "text": "Sample text will appear here",
       "emotion": "joy",
       "label": 1
     },
     {
-      "text": "im sat here feeling rather pleased with myself that my bathroom and bedroom are all clean and tidy and trying to work out what to wear to a uv paint party this evening",
-      "emotion": "joy",
-      "label": 1
+      "text": "Another sample text",
+      "emotion": "sadness",
+      "label": 0
+    },
+    {
+      "text": "Third sample text",
+      "emotion": "love",
+      "label": 2
     }
   ]
 }
@@ -41,27 +38,7 @@ Dataset loaded successfully! Total samples: 16000
   "limit": 5,
   "results": [
     {
-      "text": "i feel very happy and excited since i learned so many things",
-      "emotion": "joy",
-      "label": 1
-    },
-    {
-      "text": "i feel energetic and bouncy i m more than happy to go to the gym run around outside with my kids or take the pram for a long walk often i do all three in one day",
-      "emotion": "joy",
-      "label": 1
-    },
-    {
-      "text": "i feel the reason were apart of each others lives is because im in his to help him become something to push him to succeed and be successful and happy",
-      "emotion": "joy",
-      "label": 1
-    },
-    {
-      "text": "im pretty happy but a little on the nauseated side to feel thrilled",
-      "emotion": "joy",
-      "label": 1
-    },
-    {
-      "text": "im feeling happy and well",
+      "text": "Sample containing the word happy",
       "emotion": "joy",
       "label": 1
     }
@@ -106,10 +83,9 @@ Dataset loaded successfully! Total samples: 16000
       "emotion": "surprise",
       "label": 5,
       "count": 572,
-      "percentage": 3.57
+      "percentage": 3.58
     }
   ],
   "most_common": "joy",
   "least_common": "surprise"
 }
-
